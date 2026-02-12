@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg-color: #ffffff;
+    --text-color: #111111;
+  }
+
+  body {
+    @apply bg-[var(--bg-color)] text-[var(--text-color)] antialiased;
+  }
+}
+
+/* Custom utilities if needed */
